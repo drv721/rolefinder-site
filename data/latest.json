@@ -1,17 +1,58 @@
 {
- "generated_at": "2026-12-07T13:05:15.444567+00:00",
+ "generated_at": "2026-12-07T21:05:14.685572+00:00",
  "counts": {
-  "total": 23,
-  "new": 0,
-  "new_24h": 0
+  "total": 18,
+  "new": 1,
+  "new_24h": 1
  },
- "new_since_last": [],
- "new_24h": [],
+ "new_since_last": [
+  {
+   "title": "Sr. Director, Business Development & Partnerships",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/sr-director-business-development-partnerships-at-society-of-actuaries-4497589813?position=10&pageNum=0&refId=rQYrjIwegK4MaMp6HqNdSw%3D%3D&trackingId=vRGi3Y1t73WpoQlrDy3p4Q%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Society of Actuaries",
+   "lid": "4497589813",
+   "id": "linkedin-4497589813",
+   "first_seen": "2026-12-07T21:05:14.666759+00:00",
+   "new": true,
+   "is_24h": true
+  }
+ ],
+ "new_24h": [
+  {
+   "title": "Sr. Director, Business Development & Partnerships",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/sr-director-business-development-partnerships-at-society-of-actuaries-4497589813?position=10&pageNum=0&refId=rQYrjIwegK4MaMp6HqNdSw%3D%3D&trackingId=vRGi3Y1t73WpoQlrDy3p4Q%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Society of Actuaries",
+   "lid": "4497589813",
+   "id": "linkedin-4497589813",
+   "first_seen": "2026-12-07T21:05:14.666759+00:00",
+   "new": true,
+   "is_24h": true
+  }
+ ],
  "open": [
+  {
+   "title": "Sr. Director, Business Development & Partnerships",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/sr-director-business-development-partnerships-at-society-of-actuaries-4497589813?position=10&pageNum=0&refId=rQYrjIwegK4MaMp6HqNdSw%3D%3D&trackingId=vRGi3Y1t73WpoQlrDy3p4Q%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Society of Actuaries",
+   "lid": "4497589813",
+   "id": "linkedin-4497589813",
+   "first_seen": "2026-12-07T21:05:14.666759+00:00",
+   "new": true,
+   "is_24h": true
+  },
   {
    "title": "Director of Partnerships and Strategic Growth",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-partnerships-and-strategic-growth-at-northeastern-university-4498813035?position=8&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=PmreVNPdf0lMU6Ugds0xGA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-partnerships-and-strategic-growth-at-northeastern-university-4498813035?position=7&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=IckkxXWI5sARjUwqVeWD4A%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Northeastern University",
@@ -22,35 +63,9 @@
    "is_24h": false
   },
   {
-   "title": "Director of Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/director-of-partnerships-at-ennoble-care-4496136584?position=10&pageNum=0&refId=wxF8YbudMu8hdryxPeLwdA%3D%3D&trackingId=7hbma68f9FvMPoqbZQECWg%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Ennoble Care",
-   "lid": "4496136584",
-   "id": "linkedin-4496136584",
-   "first_seen": "2026-12-04T21:05:18.642949+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Manager, Business Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/manager-business-partnerships-at-walgreens-4498566545?position=9&pageNum=0&refId=GGfrfcTRXuB98U7KG%2Bts7Q%3D%3D&trackingId=EC0KJmF4krajOt6m7uxaIw%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Walgreens",
-   "lid": "4498566545",
-   "id": "linkedin-4498566545",
-   "first_seen": "2026-12-04T21:05:18.642672+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "Director of Community Impact & Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-community-impact-partnerships-at-american-kidney-fund-4498232476?position=1&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=9uIuqDjUqFzBbItYHyo2Mg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-community-impact-partnerships-at-american-kidney-fund-4498232476?position=1&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=53qI0apz5ojqzGXVcNHFhg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "American Kidney Fund",
@@ -61,22 +76,48 @@
    "is_24h": false
   },
   {
-   "title": "Manager of Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/manager-of-partnerships-at-mrbeast-4497820612?position=4&pageNum=0&refId=GGfrfcTRXuB98U7KG%2Bts7Q%3D%3D&trackingId=Gp%2F2Vr0JLii6Ui3AeR8YCA%3D%3D",
+   "title": "Senior Director of Major and Corporate Giving",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/senior-director-of-major-and-corporate-giving-at-ymca-of-greater-seattle-4495439191?position=9&pageNum=0&refId=pNH017WvvUorE9owgkL%2Feg%3D%3D&trackingId=8RqD89TTEwMF6GNcvm942w%3D%3D",
    "published": "",
    "source": "linkedin",
-   "company": "MrBeast",
-   "lid": "4497820612",
-   "id": "linkedin-4497820612",
-   "first_seen": "2026-12-02T21:05:18.207239+00:00",
+   "company": "YMCA of Greater Seattle",
+   "lid": "4495439191",
+   "id": "linkedin-4495439191",
+   "first_seen": "2026-12-03T13:05:16.955758+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/manager-consumer-integrated-marketing-strategic-bets-at-doordash-4495416029?position=3&pageNum=0&refId=1d60BR%2Bzo6SLPal4xuol2g%3D%3D&trackingId=RdXffbium4PQ6oUZk3PZFA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "DoorDash",
+   "lid": "4495416029",
+   "id": "linkedin-4495416029",
+   "first_seen": "2026-12-02T21:05:18.208028+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/manager-consumer-integrated-marketing-strategic-bets-at-doordash-4495411227?position=6&pageNum=0&refId=1d60BR%2Bzo6SLPal4xuol2g%3D%3D&trackingId=NSZSMwrt4HRrOJ23tu1Jbg%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "DoorDash",
+   "lid": "4495411227",
+   "id": "linkedin-4495411227",
+   "first_seen": "2026-12-02T21:05:18.207564+00:00",
    "new": false,
    "is_24h": false
   },
   {
    "title": "Director Strategic Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-strategic-partnerships-at-university-of-south-florida-4495112044?position=5&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=5xzDoI9VviFRg3LmkpHk2w%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-strategic-partnerships-at-university-of-south-florida-4495112044?position=5&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=UhLfSSBJJ2%2F%2BHiQetT6lWA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "University of South Florida",
@@ -87,35 +128,9 @@
    "is_24h": false
   },
   {
-   "title": "Senior Director of Community Outreach and Shelter Plus Care",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/senior-director-of-community-outreach-and-shelter-plus-care-at-queen-of-peace-center-4496200279?position=6&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=SfgcPb4QQ8BEOn28poU%2BGA%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Queen of Peace Center",
-   "lid": "4496200279",
-   "id": "linkedin-4496200279",
-   "first_seen": "2026-12-01T21:05:22.819703+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Senior Manager, Product Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/senior-manager-product-partnerships-at-salesforce-4490984824?position=10&pageNum=0&refId=GGfrfcTRXuB98U7KG%2Bts7Q%3D%3D&trackingId=yydW99WAljaVBTEM4oQp7A%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Salesforce",
-   "lid": "4490984824",
-   "id": "linkedin-4490984824",
-   "first_seen": "2026-11-17T13:05:18.010868+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "Director of Community Service & Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-community-service-partnerships-at-university-of-massachusetts-dartmouth-4489839219?position=4&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=J0iS03sJbwBKCVoiYafs5Q%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-community-service-partnerships-at-university-of-massachusetts-dartmouth-4489839219?position=4&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=My0mVrJaoEHEzNdCfr9omw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "University of Massachusetts Dartmouth",
@@ -126,61 +141,9 @@
    "is_24h": false
   },
   {
-   "title": "Risk Partnerships Manager, Networks and Acquiring",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/risk-partnerships-manager-networks-and-acquiring-at-stripe-4490035804?position=7&pageNum=0&refId=GGfrfcTRXuB98U7KG%2Bts7Q%3D%3D&trackingId=x1z3gairPMUeW40aOdG4xA%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Stripe",
-   "lid": "4490035804",
-   "id": "linkedin-4490035804",
-   "first_seen": "2026-11-12T13:05:16.646015+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Strategic Partner Development Manager, Applied AI ISV Partnerships, HCLS Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-applied-ai-isv-partnerships-hcls-partnerships-at-google-4488696671?position=1&pageNum=0&refId=GGfrfcTRXuB98U7KG%2Bts7Q%3D%3D&trackingId=mwLsVYiVmsa8%2BFLkiyNoWQ%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Google",
-   "lid": "4488696671",
-   "id": "linkedin-4488696671",
-   "first_seen": "2026-11-11T21:05:19.752134+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Strategic Partner Development Manager, Applied AI ISV Partnerships, Retail",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-applied-ai-isv-partnerships-retail-at-google-4489022308?position=2&pageNum=0&refId=GGfrfcTRXuB98U7KG%2Bts7Q%3D%3D&trackingId=Fj%2Bz4Gdb8UynX2QC8MYjBg%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Google",
-   "lid": "4489022308",
-   "id": "linkedin-4489022308",
-   "first_seen": "2026-11-11T21:05:19.752035+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "VP, Community & Sustainability",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/vp-community-sustainability-at-riot-platforms-inc-4487969725?position=3&pageNum=0&refId=UT9VNIqTup7s7QbT%2BGympg%3D%3D&trackingId=QPwl8R2Uhn5WVz4E0hKxQQ%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Riot Platforms, Inc.",
-   "lid": "4487969725",
-   "id": "linkedin-4487969725",
-   "first_seen": "2026-11-10T13:05:18.242001+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "CLOSED - Director of Statewide Growth &amp;amp; Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/closed-director-of-statewide-growth-amp-amp-partnerships-at-ymca-of-the-usa-4482563510?position=10&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=PL%2FPgoshgZkQRbbSnlVjiw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/closed-director-of-statewide-growth-amp-amp-partnerships-at-ymca-of-the-usa-4482563510?position=9&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=l66vqmbikXOmyHuvchrg3w%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "YMCA of the USA",
@@ -193,7 +156,7 @@
   {
    "title": "Manager, Project Manager | Market Community Engagement Lead - Chicago (Central Region)",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/manager-project-manager-market-community-engagement-lead-chicago-central-region-at-capital-one-4482747899?position=5&pageNum=0&refId=KdMmlJ3SEofspHv2Wj9jJg%3D%3D&trackingId=mbCt%2Bu6AHB7kwtG33xPdeQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-project-manager-market-community-engagement-lead-chicago-central-region-at-capital-one-4482747899?position=4&pageNum=0&refId=pfgU54GrH3CTXzoaUaGqwQ%3D%3D&trackingId=wLc3u4J2BHAFXVuRnIumQw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Capital One",
@@ -206,7 +169,7 @@
   {
    "title": "Community Empowerment Manager",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/community-empowerment-manager-at-mortenson-4481784552?position=8&pageNum=0&refId=KdMmlJ3SEofspHv2Wj9jJg%3D%3D&trackingId=mKhY8KkqKB1cnwmW5dyO3g%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/community-empowerment-manager-at-mortenson-4481784552?position=6&pageNum=0&refId=pfgU54GrH3CTXzoaUaGqwQ%3D%3D&trackingId=Lw3QEkFMVphAaWje9cbD5g%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Mortenson",
@@ -219,7 +182,7 @@
   {
    "title": "Head of Partnerships - Baseball and Softball",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-baseball-and-softball-at-double-good-4480414251?position=3&pageNum=0&refId=wxF8YbudMu8hdryxPeLwdA%3D%3D&trackingId=jwQ%2BA%2Fp3KTGRt2mF5wphOw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-baseball-and-softball-at-double-good-4480414251?position=5&pageNum=0&refId=rQYrjIwegK4MaMp6HqNdSw%3D%3D&trackingId=glfum1n7eXqy2MAuaNdTgA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Double Good",
@@ -232,7 +195,7 @@
   {
    "title": "Head of Partnerships - Education",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-education-at-double-good-4481265451?position=1&pageNum=0&refId=wxF8YbudMu8hdryxPeLwdA%3D%3D&trackingId=EMs%2Fecn5zNQxvA%2FWRHi2Lg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-education-at-double-good-4481265451?position=1&pageNum=0&refId=rQYrjIwegK4MaMp6HqNdSw%3D%3D&trackingId=0lHuq%2BE3x9tjT4MHuZJKnA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Double Good",
@@ -245,7 +208,20 @@
   {
    "title": "Community Impact Director",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/community-impact-director-at-american-heart-association-4471929777?position=9&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=VX9uxraV3e5%2BHq%2F%2Bn3DGVQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/community-impact-director-at-american-heart-association-4471929776?position=10&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=HuuuUSloe1dAnXKrViSJrA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "American Heart Association",
+   "lid": "4471929776",
+   "id": "linkedin-4471929776",
+   "first_seen": "2026-10-02T12:05:17.105100+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Community Impact Director",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/community-impact-director-at-american-heart-association-4471929777?position=8&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=EuUwTs4Q90w4W%2Bs%2BI8tveA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "American Heart Association",
@@ -256,9 +232,22 @@
    "is_24h": false
   },
   {
+   "title": "Foundation and Corporate Relations Director | Hybrid \u2013 3 Days Onsite",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/foundation-and-corporate-relations-director-hybrid-%E2%80%93-3-days-onsite-at-vns-health-4471230451?position=2&pageNum=0&refId=pNH017WvvUorE9owgkL%2Feg%3D%3D&trackingId=LwUu%2B3oqnLZl9xrZixoi5g%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "VNS Health",
+   "lid": "4471230451",
+   "id": "linkedin-4471230451",
+   "first_seen": "2026-09-29T12:05:18.686424+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Director of Community Engagement",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-community-engagement-at-goodwill-southern-los-angeles-county-4472096315?position=7&pageNum=0&refId=uuEywEizR4%2F9clLAJHq3HA%3D%3D&trackingId=qoBphmrVvH7WnDWr0MoRfA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-community-engagement-at-goodwill-southern-los-angeles-county-4472096315?position=6&pageNum=0&refId=hAJrOvtWJbvi5MPUPNMhug%3D%3D&trackingId=Xna004IpXdfNqvTu4NmA%2Fg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Goodwill Southern Los Angeles County",
@@ -269,35 +258,9 @@
    "is_24h": false
   },
   {
-   "title": "Business Development and Channel Partnerships Manager",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/business-development-and-channel-partnerships-manager-at-early-warning-4470973512?position=3&pageNum=0&refId=GGfrfcTRXuB98U7KG%2Bts7Q%3D%3D&trackingId=A3M8ZOSDI02LjAHC9oB5jA%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Early Warning",
-   "lid": "4470973512",
-   "id": "linkedin-4470973512",
-   "first_seen": "2026-09-26T12:05:17.652188+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Strategic Partnerships Director - Ped Endo",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partnerships-director-ped-endo-at-bioliance-life-science-partners-4416412411?position=5&pageNum=0&refId=wxF8YbudMu8hdryxPeLwdA%3D%3D&trackingId=7zOVDqwW7ASIWAxJIxGdYw%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Bioliance Life Science Partners",
-   "lid": "4416412411",
-   "id": "linkedin-4416412411",
-   "first_seen": "2026-08-20T20:05:20.289517+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "Senior Manager - Community Engagement, AWS InCommunities",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/senior-manager-community-engagement-aws-incommunities-at-amazon-web-services-aws-4455916057?position=4&pageNum=0&refId=KdMmlJ3SEofspHv2Wj9jJg%3D%3D&trackingId=gj0EvOOJsXvLFbi6N53Whw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/senior-manager-community-engagement-aws-incommunities-at-amazon-web-services-aws-4455916057?position=3&pageNum=0&refId=pfgU54GrH3CTXzoaUaGqwQ%3D%3D&trackingId=fE9aniI4ZfLkt6UWIZB6WA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Amazon Web Services (AWS)",
