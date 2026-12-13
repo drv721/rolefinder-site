@@ -1,97 +1,30 @@
 {
- "generated_at": "2026-12-13T13:05:15.068072+00:00",
+ "generated_at": "2026-12-13T21:05:16.538597+00:00",
  "counts": {
-  "total": 30,
-  "new": 2,
-  "new_24h": 2
+  "total": 35,
+  "new": 0,
+  "new_24h": 0
  },
- "new_since_last": [
-  {
-   "title": "Partner Development Manager, Link - Payments Partnerships",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4501063010?position=10&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=nwJwVtdG%2B7v3SZJbH4Qmug%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Stripe",
-   "lid": "4501063010",
-   "id": "linkedin-4501063010",
-   "first_seen": "2026-12-13T13:05:15.052038+00:00",
-   "new": true,
-   "is_24h": true
-  },
-  {
-   "title": "Remote Director Home Healthcare Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/remote-director-home-healthcare-partnerships-at-kforce-inc-4500481959?position=9&pageNum=0&refId=cpqX5SIMU53Ksufi24LspQ%3D%3D&trackingId=Y9d5tPsxvSvaOM6vpjtruw%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Kforce Inc",
-   "lid": "4500481959",
-   "id": "linkedin-4500481959",
-   "first_seen": "2026-12-13T13:05:15.051746+00:00",
-   "new": true,
-   "is_24h": true
-  }
- ],
- "new_24h": [
-  {
-   "title": "Partner Development Manager, Link - Payments Partnerships",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4501063010?position=10&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=nwJwVtdG%2B7v3SZJbH4Qmug%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Stripe",
-   "lid": "4501063010",
-   "id": "linkedin-4501063010",
-   "first_seen": "2026-12-13T13:05:15.052038+00:00",
-   "new": true,
-   "is_24h": true
-  },
-  {
-   "title": "Remote Director Home Healthcare Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/remote-director-home-healthcare-partnerships-at-kforce-inc-4500481959?position=9&pageNum=0&refId=cpqX5SIMU53Ksufi24LspQ%3D%3D&trackingId=Y9d5tPsxvSvaOM6vpjtruw%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Kforce Inc",
-   "lid": "4500481959",
-   "id": "linkedin-4500481959",
-   "first_seen": "2026-12-13T13:05:15.051746+00:00",
-   "new": true,
-   "is_24h": true
-  }
- ],
+ "new_since_last": [],
+ "new_24h": [],
  "open": [
   {
    "title": "Partner Development Manager, Link - Payments Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4501063010?position=10&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=nwJwVtdG%2B7v3SZJbH4Qmug%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4501063010?position=10&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=G7QLSZlBWipmvzUm%2FnscqQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Stripe",
    "lid": "4501063010",
    "id": "linkedin-4501063010",
    "first_seen": "2026-12-13T13:05:15.052038+00:00",
-   "new": true,
-   "is_24h": true
-  },
-  {
-   "title": "Remote Director Home Healthcare Partnerships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/remote-director-home-healthcare-partnerships-at-kforce-inc-4500481959?position=9&pageNum=0&refId=cpqX5SIMU53Ksufi24LspQ%3D%3D&trackingId=Y9d5tPsxvSvaOM6vpjtruw%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Kforce Inc",
-   "lid": "4500481959",
-   "id": "linkedin-4500481959",
-   "first_seen": "2026-12-13T13:05:15.051746+00:00",
-   "new": true,
-   "is_24h": true
+   "new": false,
+   "is_24h": false
   },
   {
    "title": "Strategic Partnerships Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partnerships-manager-at-plymouth-rock-assurance-4500553886?position=1&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=eg27WBwecsiKUwSfnbWSpA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/strategic-partnerships-manager-at-plymouth-rock-assurance-4500553886?position=1&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=PoQjkmtPV3zA7bGivlKxjg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Plymouth Rock Assurance",
@@ -102,9 +35,35 @@
    "is_24h": false
   },
   {
+   "title": "Sr. Manager Corporate Social Responsibility (CSR)",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/sr-manager-corporate-social-responsibility-csr-at-rtx-4501314237?position=5&pageNum=0&refId=niL%2FoP7LFoRElQ1Wca8Ttg%3D%3D&trackingId=IF1TMlRx0FmU4SNvAr7QSQ%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "RTX",
+   "lid": "4501314237",
+   "id": "linkedin-4501314237",
+   "first_seen": "2026-12-11T21:05:17.825982+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Manager Corporate Social Responsibility (CSR)",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/manager-corporate-social-responsibility-csr-at-rtx-4501310501?position=4&pageNum=0&refId=niL%2FoP7LFoRElQ1Wca8Ttg%3D%3D&trackingId=MDtIuuS9WbIxLC5vQtfX5g%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "RTX",
+   "lid": "4501310501",
+   "id": "linkedin-4501310501",
+   "first_seen": "2026-12-11T21:05:17.825965+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Integrated Marketing Manager, Industrial & Commercial",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-industrial-commercial-at-nvent-4501074046?position=10&pageNum=0&refId=ggoQ72Z5Jj1DzBoNLmktQA%3D%3D&trackingId=4kpOlD8DAP%2FzGF1aIziKKw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-industrial-commercial-at-nvent-4501074046?position=10&pageNum=0&refId=GtTsPwu8gEOKlrDTbZiBQg%3D%3D&trackingId=L2HyO7SXt86%2Bwm0qO8413w%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "nVent",
@@ -117,7 +76,7 @@
   {
    "title": "Strategic Partnerships Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partnerships-manager-at-texas-a-m-university-system-4500042319?position=9&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=PzDSfdtjfwriaVeHoQf4Ag%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/strategic-partnerships-manager-at-texas-a-m-university-system-4500042319?position=9&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=Z15nyskFl3BkquXQnHZDWA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Texas A&M University System",
@@ -130,7 +89,7 @@
   {
    "title": "Partnerships Manager - PE",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/partnerships-manager-pe-at-hibob-4499373879?position=8&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=wninn%2BvXiPH8SYF39DI0tQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/partnerships-manager-pe-at-hibob-4499373879?position=8&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=zALrTn5c6wUbc0wOCaJPTw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "HiBob",
@@ -143,7 +102,7 @@
   {
    "title": "Partnerships Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/partnerships-manager-at-incommon-4499145045?position=3&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=RUJf4WMGDDcRohYw%2BLoQwA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/partnerships-manager-at-incommon-4499145045?position=3&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=Oyv3I6XxXW6N98OtrtCIUw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "InCommon",
@@ -154,9 +113,22 @@
    "is_24h": false
   },
   {
+   "title": "Director, Community Relations",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/director-community-relations-at-meridian-of-illinois-4501059790?position=2&pageNum=0&refId=BTygi%2BNL7A5sn0e2sV3Qlw%3D%3D&trackingId=MnB2N3qlfaku3ltzUiVgUA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Meridian of Illinois",
+   "lid": "4501059790",
+   "id": "linkedin-4501059790",
+   "first_seen": "2026-12-11T21:05:17.824884+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Sponsorship Activation & Corporate Engagement Manager",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/sponsorship-activation-corporate-engagement-manager-at-constellation-4499764948?position=1&pageNum=0&refId=r5qczM1FBOfG0OUPyhFz8A%3D%3D&trackingId=0IH%2FYC77B8vxvFdH5E4yIg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/sponsorship-activation-corporate-engagement-manager-at-constellation-4499764948?position=2&pageNum=0&refId=UwRuXIs%2FwYs6Cp%2BOWFmgRw%3D%3D&trackingId=7CTHZVnJWR4P5NUxaBJJ7w%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Constellation",
@@ -169,7 +141,7 @@
   {
    "title": "Director, Strategic AI Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-strategic-ai-partnerships-at-dropbox-4492098965?position=7&pageNum=0&refId=qYX4NhFulvxrD%2BKOb1n4Kw%3D%3D&trackingId=TtGP%2BpH43js%2B7kqSKQs6XQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-strategic-ai-partnerships-at-dropbox-4492098965?position=8&pageNum=0&refId=gcjR9BwAfWmbuqMPpJ3Maw%3D%3D&trackingId=WDlkk%2F3%2Fz9YZae1GJakXFg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Dropbox",
@@ -182,7 +154,7 @@
   {
    "title": "Director, Banking Partnerships - Americas",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-banking-partnerships-americas-at-trustly-4500815391?position=5&pageNum=0&refId=qYX4NhFulvxrD%2BKOb1n4Kw%3D%3D&trackingId=rj1EsPR2bLzFcJdaImBP9w%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-banking-partnerships-americas-at-trustly-4500815391?position=5&pageNum=0&refId=gcjR9BwAfWmbuqMPpJ3Maw%3D%3D&trackingId=bSKipZFIdA6AvwiLRzEGTQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Trustly",
@@ -195,7 +167,7 @@
   {
    "title": "Integrated Marketing Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-first-horizon-bank-4500426480?position=5&pageNum=0&refId=ggoQ72Z5Jj1DzBoNLmktQA%3D%3D&trackingId=n62tXAU1eOid%2FgOvd6WEPQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-first-horizon-bank-4500426480?position=5&pageNum=0&refId=GtTsPwu8gEOKlrDTbZiBQg%3D%3D&trackingId=5XiWVK8XLO0CsxBv6GGVCQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "First Horizon Bank",
@@ -208,7 +180,7 @@
   {
    "title": "Antom Strategic Partnership Manager - Financial Insititutions",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/antom-strategic-partnership-manager-financial-insititutions-at-ant-international-4499759266?position=2&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=sty33AjiZh%2BnFN%2Fv4ZyBeQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/antom-strategic-partnership-manager-financial-insititutions-at-ant-international-4499759266?position=2&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=F6mmwIsqk7vimSd9NZDIYw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Ant International",
@@ -219,22 +191,22 @@
    "is_24h": false
   },
   {
-   "title": "Director of Wholesale Regional Partnerships - Central",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/director-of-wholesale-regional-partnerships-central-at-berkshire-hathaway-guard-insurance-companies-4500413760?position=2&pageNum=0&refId=cpqX5SIMU53Ksufi24LspQ%3D%3D&trackingId=yxaldub17gioiQ75fdyKRw%3D%3D",
+   "title": "Manager, CSR & Sustainability, CSR & Sustainability team",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/manager-csr-sustainability-csr-sustainability-team-at-amazon-lab126-4500278282?position=1&pageNum=0&refId=niL%2FoP7LFoRElQ1Wca8Ttg%3D%3D&trackingId=cyrBv7pv2FlJtDuDwv%2B49A%3D%3D",
    "published": "",
    "source": "linkedin",
-   "company": "Berkshire Hathaway GUARD Insurance Companies",
-   "lid": "4500413760",
-   "id": "linkedin-4500413760",
-   "first_seen": "2026-12-09T21:05:18.000353+00:00",
+   "company": "Amazon Lab126",
+   "lid": "4500278282",
+   "id": "linkedin-4500278282",
+   "first_seen": "2026-12-09T21:05:18.001001+00:00",
    "new": false,
    "is_24h": false
   },
   {
    "title": "Sr. Technology Partner Director, Product Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/sr-technology-partner-director-product-partnerships-at-databricks-4490820025?position=6&pageNum=0&refId=qYX4NhFulvxrD%2BKOb1n4Kw%3D%3D&trackingId=d37zi3tT%2F23%2BsTIRGZsYkg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/sr-technology-partner-director-product-partnerships-at-databricks-4490820025?position=7&pageNum=0&refId=gcjR9BwAfWmbuqMPpJ3Maw%3D%3D&trackingId=Ft7OL8oWoMPgx0cD8aaULg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Databricks",
@@ -245,35 +217,35 @@
    "is_24h": false
   },
   {
-   "title": "Executive Director of Development, Corporate Giving",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/executive-director-of-development-corporate-giving-at-seattle-children-s-4500255313?position=4&pageNum=0&refId=imJCVnSViMiDIshCE1eRog%3D%3D&trackingId=ZrRlRgDpIHudtg2riA0GSw%3D%3D",
+   "title": "Community Engagement Manager, AWS InCommunities",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/community-engagement-manager-aws-incommunities-at-amazon-web-services-aws-4500288052?position=5&pageNum=0&refId=01flFj3%2Bg7%2FrO%2B8PNKSd9A%3D%3D&trackingId=g501WS6Mx3tiuwcYIgjsww%3D%3D",
    "published": "",
    "source": "linkedin",
-   "company": "Seattle Children's",
-   "lid": "4500255313",
-   "id": "linkedin-4500255313",
-   "first_seen": "2026-12-09T13:05:17.016993+00:00",
+   "company": "Amazon Web Services (AWS)",
+   "lid": "4500288052",
+   "id": "linkedin-4500288052",
+   "first_seen": "2026-12-09T13:05:17.016349+00:00",
    "new": false,
    "is_24h": false
   },
   {
-   "title": "Senior Director of Major and Corporate Giving",
+   "title": "Field Marketing Community & Engagement Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/senior-director-of-major-and-corporate-giving-at-ymca-of-greater-seattle-4495439191?position=3&pageNum=0&refId=imJCVnSViMiDIshCE1eRog%3D%3D&trackingId=j%2FXctwcM52%2BVDRByDRXXVw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/field-marketing-community-engagement-manager-at-turnpoint-services-4497443064?position=4&pageNum=0&refId=Yb%2BNdMNHnyCLNoPIF5Cs%2BA%3D%3D&trackingId=YqbzBA8muqx2Dpztcr8ZBQ%3D%3D",
    "published": "",
    "source": "linkedin",
-   "company": "YMCA of Greater Seattle",
-   "lid": "4495439191",
-   "id": "linkedin-4495439191",
-   "first_seen": "2026-12-03T13:05:16.955758+00:00",
+   "company": "TurnPoint Services",
+   "lid": "4497443064",
+   "id": "linkedin-4497443064",
+   "first_seen": "2026-12-08T21:05:16.079762+00:00",
    "new": false,
    "is_24h": false
   },
   {
    "title": "Billboard: Brand Partnerships Manager",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/billboard-brand-partnerships-manager-at-penske-media-corporation-4496671899?position=2&pageNum=0&refId=r5qczM1FBOfG0OUPyhFz8A%3D%3D&trackingId=5QVtA7C0uooRO%2BA%2BEHf0jA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/billboard-brand-partnerships-manager-at-penske-media-corporation-4496671899?position=2&pageNum=0&refId=ekTOIpg4ITvkhM%2BuTwTMxw%3D%3D&trackingId=mfXG0ioiTVTVYKqLsiLLUQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Penske Media Corporation",
@@ -284,22 +256,9 @@
    "is_24h": false
   },
   {
-   "title": "Strategic Partner Development Manager, FSI, Applied AI ISV Partnerships",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-fsi-applied-ai-isv-partnerships-at-google-4491156942?position=5&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=GKzzmrjuqqaZd7nZgUK52g%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Google",
-   "lid": "4491156942",
-   "id": "linkedin-4491156942",
-   "first_seen": "2026-11-23T21:05:20.059887+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "Manager \u2013 Financial Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/manager-%E2%80%93-financial-partnerships-at-hyatt-4492738088?position=3&pageNum=0&refId=VokEU%2BTPMMgeGO%2FGt73ihA%3D%3D&trackingId=nIe94O9tdnjmk0IsSaNCVA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-%E2%80%93-financial-partnerships-at-hyatt-4492738088?position=3&pageNum=0&refId=a7PilbLCeABbpzFF8vHDJg%3D%3D&trackingId=C8LpqsO0E4tiYjHwqHe4Yw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Hyatt",
@@ -312,7 +271,7 @@
   {
    "title": "Manager Strategic Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/manager-strategic-partnerships-at-swivel-4492042782?position=7&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=yCaTg%2Bmf7dTEr6fHYm1F2g%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-strategic-partnerships-at-swivel-4492042782?position=7&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=9iZC60fW4pxV2n2HOf%2B9hg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "SWIVEL",
@@ -325,7 +284,7 @@
   {
    "title": "Manager Strategic Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/manager-strategic-partnerships-at-swbc-4491865291?position=6&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=jeNjXZ64VEuyDPoO3O%2F1eA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-strategic-partnerships-at-swbc-4491865291?position=6&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=q0KDwlI%2FgajpRxaMIYz%2BXg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "SWBC",
@@ -338,7 +297,7 @@
   {
    "title": "Manager, Talent Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/manager-talent-partnerships-at-later-4492234377?position=6&pageNum=0&refId=r5qczM1FBOfG0OUPyhFz8A%3D%3D&trackingId=QRI%2BmTcsjSm7x5PfoMZQIA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-talent-partnerships-at-later-4492234377?position=6&pageNum=0&refId=ekTOIpg4ITvkhM%2BuTwTMxw%3D%3D&trackingId=5%2Bk%2FqgcS%2BrFeLlq3f7tvBQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Later",
@@ -351,7 +310,7 @@
   {
    "title": "Strategic Partner Development Manager, FSI, Applied AI ISV Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-fsi-applied-ai-isv-partnerships-at-google-4491178142?position=2&pageNum=0&refId=VokEU%2BTPMMgeGO%2FGt73ihA%3D%3D&trackingId=GG7yq%2B3DdPuLuHxI75QNMA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-fsi-applied-ai-isv-partnerships-at-google-4491178142?position=2&pageNum=0&refId=a7PilbLCeABbpzFF8vHDJg%3D%3D&trackingId=xmlLfzXX4sWVMIa%2FPYtYew%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Google",
@@ -364,7 +323,20 @@
   {
    "title": "Strategic Partner Development Manager, Applied AI Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-applied-ai-partnerships-at-google-4489758873?position=4&pageNum=0&refId=YfJqdIKAVX3oRwdCmVN%2B%2Bw%3D%3D&trackingId=6fWiHd4AfPrBcD4IWIPYYw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-applied-ai-partnerships-at-google-4489767530?position=5&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=tgRLjtzD9YR6KcwKGrl9fw%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Google",
+   "lid": "4489767530",
+   "id": "linkedin-4489767530",
+   "first_seen": "2026-11-16T21:05:19.722533+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Strategic Partner Development Manager, Applied AI Partnerships",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-applied-ai-partnerships-at-google-4489758873?position=4&pageNum=0&refId=jSwqXJYC6mjc1LSvQeoO8Q%3D%3D&trackingId=PaETT3GDUKIk6Eu3L88bSg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Google",
@@ -377,7 +349,7 @@
   {
    "title": "Strategic Partner Development Manager, Applied AI Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-applied-ai-partnerships-at-google-4489764680?position=1&pageNum=0&refId=VokEU%2BTPMMgeGO%2FGt73ihA%3D%3D&trackingId=Z3LYO91k87WlTHzK00YSkg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/strategic-partner-development-manager-applied-ai-partnerships-at-google-4489764680?position=1&pageNum=0&refId=a7PilbLCeABbpzFF8vHDJg%3D%3D&trackingId=CVxmIMcwhaQpiEtf%2FLK22Q%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Google",
@@ -388,9 +360,22 @@
    "is_24h": false
   },
   {
+   "title": "Director, Employer Partnerships: Business & Finance",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/director-employer-partnerships-business-finance-at-braven-4487806207?position=6&pageNum=0&refId=BTygi%2BNL7A5sn0e2sV3Qlw%3D%3D&trackingId=TcZD3%2B52kBebSXnl2OFfgw%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Braven",
+   "lid": "4487806207",
+   "id": "linkedin-4487806207",
+   "first_seen": "2026-11-10T21:05:19.165455+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Director, Business Development - AI Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-business-development-ai-partnerships-at-qualcomm-4484531585?position=2&pageNum=0&refId=qYX4NhFulvxrD%2BKOb1n4Kw%3D%3D&trackingId=YglyF8LGGuNBR%2BJe9stItA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-business-development-ai-partnerships-at-qualcomm-4484531585?position=2&pageNum=0&refId=gcjR9BwAfWmbuqMPpJ3Maw%3D%3D&trackingId=1PFfskKP1kCBlyc0dKrXMg%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Qualcomm",
@@ -403,7 +388,7 @@
   {
    "title": "Director, Employer Partnerships : Gov., Law, Edu., Nonprofit, Health & Media",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/director-employer-partnerships-gov-law-edu-nonprofit-health-media-at-braven-4477315740?position=8&pageNum=0&refId=cpqX5SIMU53Ksufi24LspQ%3D%3D&trackingId=un7qdU3JmtTV6cqTsP6pxQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-employer-partnerships-gov-law-edu-nonprofit-health-media-at-braven-4477315740?position=3&pageNum=0&refId=BTygi%2BNL7A5sn0e2sV3Qlw%3D%3D&trackingId=qsIOTWnSl%2F2Tiql4e%2FgglQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Braven",
@@ -414,9 +399,22 @@
    "is_24h": false
   },
   {
+   "title": "Head of Partnerships - Soccer",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-soccer-at-double-good-4477462513?position=7&pageNum=0&refId=BTygi%2BNL7A5sn0e2sV3Qlw%3D%3D&trackingId=yqClOwtVnm1%2F3WqxqCPEvg%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Double Good",
+   "lid": "4477462513",
+   "id": "linkedin-4477462513",
+   "first_seen": "2026-10-09T12:05:16.846393+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Director of Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-partnerships-at-home-solutions-4450647437?position=4&pageNum=0&refId=qYX4NhFulvxrD%2BKOb1n4Kw%3D%3D&trackingId=iyb59KLlLTUVm2qWdqTDIw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-partnerships-at-home-solutions-4450647437?position=4&pageNum=0&refId=gcjR9BwAfWmbuqMPpJ3Maw%3D%3D&trackingId=Rt6B5UbyfBckNaViqiGXeA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Home Solutions",
@@ -427,28 +425,41 @@
    "is_24h": false
   },
   {
-   "title": "Director of Data & AI Partnerships, Life Sciences",
+   "title": "Senior Manager, Corporate Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/director-of-data-ai-partnerships-life-sciences-at-tempus-ai-4422022675?position=5&pageNum=0&refId=cpqX5SIMU53Ksufi24LspQ%3D%3D&trackingId=Gf0u%2BbVHCRRnh5TiK8Bjhg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/senior-manager-corporate-partnerships-at-city-year-4458981667?position=5&pageNum=0&refId=a7PilbLCeABbpzFF8vHDJg%3D%3D&trackingId=7eUs8Nj64Z8POCm8S6VGUw%3D%3D",
    "published": "",
    "source": "linkedin",
-   "company": "Tempus AI",
-   "lid": "4422022675",
-   "id": "linkedin-4422022675",
-   "first_seen": "2026-08-27T20:05:19.742276+00:00",
+   "company": "City Year",
+   "lid": "4458981667",
+   "id": "linkedin-4458981667",
+   "first_seen": "2026-08-28T20:05:16.307069+00:00",
    "new": false,
    "is_24h": false
   },
   {
    "title": "Director Payments, Ecosystem and Marketplace Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-payments-ecosystem-and-marketplace-partnerships-at-dailypay-4436096834?position=3&pageNum=0&refId=qYX4NhFulvxrD%2BKOb1n4Kw%3D%3D&trackingId=18WedNdepKi%2Fqnu7sBrjiw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-payments-ecosystem-and-marketplace-partnerships-at-dailypay-4436096834?position=3&pageNum=0&refId=gcjR9BwAfWmbuqMPpJ3Maw%3D%3D&trackingId=SUi4CHrQy2FeZ6DHitR00g%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "DailyPay",
    "lid": "4436096834",
    "id": "linkedin-4436096834",
    "first_seen": "2026-08-24T20:05:21.650665+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Senior Manager - Community Engagement, AWS InCommunities",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/senior-manager-community-engagement-aws-incommunities-at-amazon-web-services-aws-4455916057?position=6&pageNum=0&refId=01flFj3%2Bg7%2FrO%2B8PNKSd9A%3D%3D&trackingId=nTVnaaSc4en7nAbmwalYTA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Amazon Web Services (AWS)",
+   "lid": "4455916057",
+   "id": "linkedin-4455916057",
+   "first_seen": "2026-08-18T20:05:29.736620+00:00",
    "new": false,
    "is_24h": false
   }
