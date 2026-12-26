@@ -1,58 +1,110 @@
 {
- "generated_at": "2026-12-25T21:05:16.679732+00:00",
+ "generated_at": "2026-12-26T13:05:16.972420+00:00",
  "counts": {
-  "total": 42,
-  "new": 1,
-  "new_24h": 1
+  "total": 49,
+  "new": 2,
+  "new_24h": 2
  },
  "new_since_last": [
   {
-   "title": "Sponsorship Sales Manager",
+   "title": "SHE Media: Manager, Healthcare Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/sponsorship-sales-manager-at-candr-talent-4504811790?position=10&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=CoOhrpB3X2XfKtovlGKyxQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/she-media-manager-healthcare-partnerships-at-penske-media-corporation-4504630032?position=10&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=yfswbGdY9BfePoY5fdN7oA%3D%3D",
    "published": "",
    "source": "linkedin",
-   "company": "Candr Talent",
-   "lid": "4504811790",
-   "id": "linkedin-4504811790",
-   "first_seen": "2026-12-25T21:05:16.661609+00:00",
+   "company": "Penske Media Corporation",
+   "lid": "4504630032",
+   "id": "linkedin-4504630032",
+   "first_seen": "2026-12-26T13:05:16.957996+00:00",
+   "new": true,
+   "is_24h": true
+  },
+  {
+   "title": "Business Development Manager (BioPharma Partnerships) - West",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/business-development-manager-biopharma-partnerships-west-at-thermo-fisher-scientific-4504259118?position=9&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=jRu5cGxDBFMLlLux%2FAPFFA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Thermo Fisher Scientific",
+   "lid": "4504259118",
+   "id": "linkedin-4504259118",
+   "first_seen": "2026-12-26T13:05:16.957748+00:00",
    "new": true,
    "is_24h": true
   }
  ],
  "new_24h": [
   {
-   "title": "Sponsorship Sales Manager",
+   "title": "SHE Media: Manager, Healthcare Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/sponsorship-sales-manager-at-candr-talent-4504811790?position=10&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=CoOhrpB3X2XfKtovlGKyxQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/she-media-manager-healthcare-partnerships-at-penske-media-corporation-4504630032?position=10&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=yfswbGdY9BfePoY5fdN7oA%3D%3D",
    "published": "",
    "source": "linkedin",
-   "company": "Candr Talent",
-   "lid": "4504811790",
-   "id": "linkedin-4504811790",
-   "first_seen": "2026-12-25T21:05:16.661609+00:00",
+   "company": "Penske Media Corporation",
+   "lid": "4504630032",
+   "id": "linkedin-4504630032",
+   "first_seen": "2026-12-26T13:05:16.957996+00:00",
+   "new": true,
+   "is_24h": true
+  },
+  {
+   "title": "Business Development Manager (BioPharma Partnerships) - West",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/business-development-manager-biopharma-partnerships-west-at-thermo-fisher-scientific-4504259118?position=9&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=jRu5cGxDBFMLlLux%2FAPFFA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Thermo Fisher Scientific",
+   "lid": "4504259118",
+   "id": "linkedin-4504259118",
+   "first_seen": "2026-12-26T13:05:16.957748+00:00",
    "new": true,
    "is_24h": true
   }
  ],
  "open": [
   {
+   "title": "SHE Media: Manager, Healthcare Partnerships",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/she-media-manager-healthcare-partnerships-at-penske-media-corporation-4504630032?position=10&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=yfswbGdY9BfePoY5fdN7oA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Penske Media Corporation",
+   "lid": "4504630032",
+   "id": "linkedin-4504630032",
+   "first_seen": "2026-12-26T13:05:16.957996+00:00",
+   "new": true,
+   "is_24h": true
+  },
+  {
+   "title": "Business Development Manager (BioPharma Partnerships) - West",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/business-development-manager-biopharma-partnerships-west-at-thermo-fisher-scientific-4504259118?position=9&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=jRu5cGxDBFMLlLux%2FAPFFA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Thermo Fisher Scientific",
+   "lid": "4504259118",
+   "id": "linkedin-4504259118",
+   "first_seen": "2026-12-26T13:05:16.957748+00:00",
+   "new": true,
+   "is_24h": true
+  },
+  {
    "title": "Sponsorship Sales Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/sponsorship-sales-manager-at-candr-talent-4504811790?position=10&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=CoOhrpB3X2XfKtovlGKyxQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/sponsorship-sales-manager-at-candr-talent-4504811790?position=6&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=WzgIwk3rSZmO7Aj%2F9Jo3%2Bw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Candr Talent",
    "lid": "4504811790",
    "id": "linkedin-4504811790",
    "first_seen": "2026-12-25T21:05:16.661609+00:00",
-   "new": true,
-   "is_24h": true
+   "new": false,
+   "is_24h": false
   },
   {
    "title": "Director, Strategic Partnerships, RPI at Work",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-strategic-partnerships-rpi-at-work-at-rensselaer-polytechnic-institute-4505476854?position=10&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=TnxWT1O39ndDVh%2Bjy9sfYg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-strategic-partnerships-rpi-at-work-at-rensselaer-polytechnic-institute-4505476854?position=8&pageNum=0&refId=9E1rCEgMRerKZi4peYmdYw%3D%3D&trackingId=0fP4TOhBEWTxzFiG2OzvmA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Rensselaer Polytechnic Institute",
@@ -63,9 +115,22 @@
    "is_24h": false
   },
   {
+   "title": "Business Development Manager (BioPharma Partnerships) - West",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/business-development-manager-biopharma-partnerships-west-at-thermo-fisher-scientific-4503196097?position=7&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=hDGzvrfKRRwMlEL0hC%2BThw%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Thermo Fisher Scientific",
+   "lid": "4503196097",
+   "id": "linkedin-4503196097",
+   "first_seen": "2026-12-25T13:05:17.425588+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Corporate and Community Partnership Manager",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/corporate-and-community-partnership-manager-at-wings-program-inc-4504673205?position=9&pageNum=0&refId=qk9C9%2Bn1uFnRvd4IlgC1GQ%3D%3D&trackingId=%2F6ITN24dv7i1pguM8K7mfQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/corporate-and-community-partnership-manager-at-wings-program-inc-4504673205?position=9&pageNum=0&refId=m5Ay70rk5CebaeYHDEg%2Fgg%3D%3D&trackingId=cxg1duktG9a5X3jtuCMzFA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "WINGS Program, Inc.",
@@ -78,7 +143,7 @@
   {
    "title": "Integrated Marketing Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-community-first-credit-union-4504993632?position=3&pageNum=0&refId=zddSWjX5mb2%2FYNUMTeu91w%3D%3D&trackingId=2SSb08gqsEtSeCk09apkJA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/integrated-marketing-manager-at-community-first-credit-union-4504993632?position=2&pageNum=0&refId=2I07B1qXhert%2Fx39LOaMUg%3D%3D&trackingId=Dq39BFQzM5wRpCmjQxdmGw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Community First Credit Union",
@@ -89,9 +154,22 @@
    "is_24h": false
   },
   {
+   "title": "Partner Development Manager, Link - Payments Partnerships",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4505987934?position=8&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=nTRAKW81QpNjk3IeHwKN8Q%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Stripe",
+   "lid": "4505987934",
+   "id": "linkedin-4505987934",
+   "first_seen": "2026-12-24T21:05:19.240709+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Director Community Investment and Development",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/director-community-investment-and-development-at-rush-university-medical-center-4505212115?position=1&pageNum=0&refId=ZRADXqS0ZG%2FYQWz1eLIy5A%3D%3D&trackingId=Dg79rIHgqKgvH%2BSiz1T12Q%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-community-investment-and-development-at-rush-university-medical-center-4505212115?position=9&pageNum=0&refId=hcgYkkOOvbb%2BbrbUWl2UNw%3D%3D&trackingId=5Bp0LQtUF1MCi56ducGJhw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Rush University Medical Center",
@@ -102,9 +180,22 @@
    "is_24h": false
   },
   {
+   "title": "Manager, Account Management - Digital Partnerships & Fintech",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/manager-account-management-digital-partnerships-fintech-at-mastercard-4503866294?position=10&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=kFUByViEWEE503xrUFSOjQ%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Mastercard",
+   "lid": "4503866294",
+   "id": "linkedin-4503866294",
+   "first_seen": "2026-12-24T13:05:18.134720+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Director, Strategic Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-strategic-partnerships-at-databricks-4478608432?position=10&pageNum=0&refId=GvS0k3jm7PAypn45ain0%2Bw%3D%3D&trackingId=bC6468JzcumdZsDvZS7vaA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-strategic-partnerships-at-databricks-4478608432?position=10&pageNum=0&refId=bdkVQerHqHIjrr3cwdH9PA%3D%3D&trackingId=7bHjrecAsafaSSVKzuKNpA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Databricks",
@@ -117,7 +208,7 @@
   {
    "title": "Catalyst Director, Partnership for Parks",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/catalyst-director-partnership-for-parks-at-city-parks-foundation-4503808961?position=6&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=udw6dK6%2F5qhDuDH3%2FiZ5sw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/catalyst-director-partnership-for-parks-at-city-parks-foundation-4503808961?position=6&pageNum=0&refId=9E1rCEgMRerKZi4peYmdYw%3D%3D&trackingId=ka2lDivViAlucclp%2Fd3Q3w%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "City Parks Foundation",
@@ -128,9 +219,22 @@
    "is_24h": false
   },
   {
+   "title": "Partner Development Manager, Link - Payments Partnerships",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4505992616?position=5&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=D9SGUqQraHANWLeoyRjDGA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Stripe",
+   "lid": "4505992616",
+   "id": "linkedin-4505992616",
+   "first_seen": "2026-12-23T21:05:16.551738+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Risk Partnerships Manager, Networks and Acquiring",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/risk-partnerships-manager-networks-and-acquiring-at-stripe-4506108129?position=4&pageNum=0&refId=qk9C9%2Bn1uFnRvd4IlgC1GQ%3D%3D&trackingId=t0%2B9%2F7XTLdk9hBrrmByEpw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/risk-partnerships-manager-networks-and-acquiring-at-stripe-4506108129?position=4&pageNum=0&refId=m5Ay70rk5CebaeYHDEg%2Fgg%3D%3D&trackingId=bJs5MeaPvQtRq4rQ6AaviA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Stripe",
@@ -143,7 +247,7 @@
   {
    "title": "Partner Development Manager, Link - Payments Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4505995462?position=2&pageNum=0&refId=qk9C9%2Bn1uFnRvd4IlgC1GQ%3D%3D&trackingId=B8ok%2FYuHi0KDr2UeaS2tvw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/partner-development-manager-link-payments-partnerships-at-stripe-4505995462?position=2&pageNum=0&refId=m5Ay70rk5CebaeYHDEg%2Fgg%3D%3D&trackingId=ZQxugly4Wq70Pf0LdYJ2Xw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Stripe",
@@ -156,7 +260,7 @@
   {
    "title": "Director, Consumer Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-consumer-partnerships-at-emed-4503119397?position=4&pageNum=0&refId=GvS0k3jm7PAypn45ain0%2Bw%3D%3D&trackingId=dRo6mkKqdUA%2BW%2BZSQxpivQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-consumer-partnerships-at-emed-4503119397?position=4&pageNum=0&refId=bdkVQerHqHIjrr3cwdH9PA%3D%3D&trackingId=i9uVLmTSk3C%2BGtkgIHVZRA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "eMed",
@@ -167,22 +271,9 @@
    "is_24h": false
   },
   {
-   "title": "Director of GBVSS Partnerships and Funding Development",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-gbvss-partnerships-and-funding-development-at-ywca-seattle-king-snohomish-4504300947?position=8&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=vMIc%2FR0eKsJonEipGOJVqg%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "YWCA Seattle | King | Snohomish",
-   "lid": "4504300947",
-   "id": "linkedin-4504300947",
-   "first_seen": "2026-12-23T13:05:27.378435+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "Sponsorship Sales Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/sponsorship-sales-manager-at-beyond-business-llc-4505480021?position=1&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=ntXyWlAt6lZse%2FSi55xVww%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/sponsorship-sales-manager-at-beyond-business-llc-4505480021?position=1&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=qroItcsXVDiOTZS%2BklJU4g%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Beyond Business, LLC",
@@ -195,7 +286,7 @@
   {
    "title": "Director of Strategic Partnerships (Multiple Regions)",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/director-of-strategic-partnerships-multiple-regions-at-jobnimbus-4505604484?position=5&pageNum=0&refId=ZRADXqS0ZG%2FYQWz1eLIy5A%3D%3D&trackingId=s%2FxepQyuv8KCOoP%2FRzUxQg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-strategic-partnerships-multiple-regions-at-jobnimbus-4505604484?position=4&pageNum=0&refId=ezOm5QcEbkrozOj3K9tHXw%3D%3D&trackingId=%2FunXAUldBA1ELP6ZMwGtLQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "JobNimbus",
@@ -208,7 +299,7 @@
   {
    "title": "Experiential & Community Marketing Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/experiential-community-marketing-manager-at-wannamaker-management-corporation-4504896820?position=4&pageNum=0&refId=99YReyNtLJOCtiH%2BsYbO0w%3D%3D&trackingId=ughd%2FNngLbIwkqR2bg%2FDoA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/experiential-community-marketing-manager-at-wannamaker-management-corporation-4504896820?position=6&pageNum=0&refId=f7oMjKXD%2BzZ%2B4jDATQfpNA%3D%3D&trackingId=bO9QGbAPRmSZcxKwUIGKyQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Wannamaker Management Corporation",
@@ -221,7 +312,7 @@
   {
    "title": "Head of Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-at-jobgether-4504489050?position=8&pageNum=0&refId=nvGUl%2BJ0V2eZCJRoeMFGjw%3D%3D&trackingId=I1vvcoBCy164XiA5FaOxAw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-at-jobgether-4504489050?position=9&pageNum=0&refId=ezOm5QcEbkrozOj3K9tHXw%3D%3D&trackingId=X6QjCV3BvddxopZ2ylunzw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Jobgether",
@@ -234,7 +325,7 @@
   {
    "title": "Director, Community & Social Impact",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-community-social-impact-at-seattle-storm-4505147375?position=4&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=otqAF5XsI%2FYUMTwfUcM3eQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-community-social-impact-at-seattle-storm-4505147375?position=3&pageNum=0&refId=9E1rCEgMRerKZi4peYmdYw%3D%3D&trackingId=AbX9wUqC0kTHojtnrNqL5w%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Seattle Storm",
@@ -247,7 +338,7 @@
   {
    "title": "Director of Community Engagement and Outreach - Division of Access and Engagement - UTK",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-community-engagement-and-outreach-division-of-access-and-engagement-utk-at-university-of-tennessee-knoxville-4504885994?position=1&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=PIE3YVvAkwoHUJOL0%2F1q6Q%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-community-engagement-and-outreach-division-of-access-and-engagement-utk-at-university-of-tennessee-knoxville-4504885994?position=1&pageNum=0&refId=9E1rCEgMRerKZi4peYmdYw%3D%3D&trackingId=TMcAQRTYp5RIBfKM%2B22dAA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "University of Tennessee, Knoxville",
@@ -258,35 +349,9 @@
    "is_24h": false
   },
   {
-   "title": "Manager, Digital Media & Partnerships",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/manager-digital-media-partnerships-at-cardiovascular-research-foundation-4503307131?position=7&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=%2BiUwyMDN59rxiOHMkqh%2FtA%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Cardiovascular Research Foundation",
-   "lid": "4503307131",
-   "id": "linkedin-4503307131",
-   "first_seen": "2026-12-22T13:05:17.502708+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Luxury Brand Activation & Partnerships Manager",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/luxury-brand-activation-partnerships-manager-at-bose-corporation-4504185637?position=2&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=i66X9%2Bj5m%2F24QQoBriDNxA%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Bose Corporation",
-   "lid": "4504185637",
-   "id": "linkedin-4504185637",
-   "first_seen": "2026-12-22T13:05:17.502683+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "Manager Corporate Partnerships, Brand Marketing Team - 1st Shift (Springdale, AR)",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/manager-corporate-partnerships-brand-marketing-team-1st-shift-springdale-ar-at-tyson-foods-4503144099?position=3&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=FAoRu61zWuIsSiAOCmO6WQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-corporate-partnerships-brand-marketing-team-1st-shift-springdale-ar-at-tyson-foods-4503144099?position=2&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=4yRq%2FuI%2BOlBP6eK3hjlQvQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Tyson Foods",
@@ -299,7 +364,7 @@
   {
    "title": "Manager, Culture Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/manager-culture-partnerships-at-gmr-marketing-4504057326?position=5&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=Dwg%2Fduch43gMcdmWSWFh%2Bw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-culture-partnerships-at-gmr-marketing-4504057326?position=3&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=N1MjQRKMqAGThHxZJMIIDQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "GMR Marketing",
@@ -310,61 +375,9 @@
    "is_24h": false
   },
   {
-   "title": "Director of GBVSS Partnerships and Funding Development",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-gbvss-partnerships-and-funding-development-at-ywca-seattle-king-snohomish-4504317153?position=7&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=%2FzmGKTZ4NQHpOkrY4%2FZyFg%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "YWCA Seattle | King | Snohomish",
-   "lid": "4504317153",
-   "id": "linkedin-4504317153",
-   "first_seen": "2026-12-19T13:05:19.084672+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Senior Director, Corporate Partnerships and Foundation Relations",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/senior-director-corporate-partnerships-and-foundation-relations-at-special-olympics-illinois-4504340487?position=10&pageNum=0&refId=ZRADXqS0ZG%2FYQWz1eLIy5A%3D%3D&trackingId=%2FKwkHLZHPBIunwRbENbx6Q%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Special Olympics Illinois",
-   "lid": "4504340487",
-   "id": "linkedin-4504340487",
-   "first_seen": "2026-12-19T13:05:19.083816+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Marketing Manager, Partnerships & Events",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/marketing-manager-partnerships-events-at-curion-4504353040?position=2&pageNum=0&refId=sq6omnQwGEt2CZbB6OrHNg%3D%3D&trackingId=8C1o6HwwbDl11QXfHx5pZQ%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "CURION",
-   "lid": "4504353040",
-   "id": "linkedin-4504353040",
-   "first_seen": "2026-12-19T13:05:19.083107+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Director, Community Relations",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/director-community-relations-at-meridian-of-illinois-4501059790?position=2&pageNum=0&refId=ZRADXqS0ZG%2FYQWz1eLIy5A%3D%3D&trackingId=%2BOH4Z7b%2FgkUAbK5raQFwaA%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Meridian of Illinois",
-   "lid": "4501059790",
-   "id": "linkedin-4501059790",
-   "first_seen": "2026-12-11T21:05:17.824884+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
    "title": "Director, Banking Partnerships - Americas",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-banking-partnerships-americas-at-trustly-4495776628?position=8&pageNum=0&refId=GvS0k3jm7PAypn45ain0%2Bw%3D%3D&trackingId=B9pTQ2GUp18zx2FXUIDN3Q%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-banking-partnerships-americas-at-trustly-4495776628?position=8&pageNum=0&refId=bdkVQerHqHIjrr3cwdH9PA%3D%3D&trackingId=KNuo98Os4ha0CSD0DUeH7g%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Trustly",
@@ -377,7 +390,7 @@
   {
    "title": "Director, Banking Partnerships - Americas",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-banking-partnerships-americas-at-trustly-4495773785?position=6&pageNum=0&refId=GvS0k3jm7PAypn45ain0%2Bw%3D%3D&trackingId=Z0RPiRkXamfFEH6ycTac%2Fw%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-banking-partnerships-americas-at-trustly-4495773785?position=6&pageNum=0&refId=bdkVQerHqHIjrr3cwdH9PA%3D%3D&trackingId=M7j96M7a6H3r1t2IbFof8g%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Trustly",
@@ -390,7 +403,7 @@
   {
    "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/manager-consumer-integrated-marketing-strategic-bets-at-doordash-4495416029?position=1&pageNum=0&refId=zddSWjX5mb2%2FYNUMTeu91w%3D%3D&trackingId=DrFFaVywCAZ%2Btyp4TQ%2Fhfg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/manager-consumer-integrated-marketing-strategic-bets-at-doordash-4495416029?position=1&pageNum=0&refId=2I07B1qXhert%2Fx39LOaMUg%3D%3D&trackingId=4BNN5HVWyveuBLfXLEIIWA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "DoorDash",
@@ -402,8 +415,8 @@
   },
   {
    "title": "Manager, Consumer Integrated Marketing, Strategic Bets",
-   "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/manager-consumer-integrated-marketing-strategic-bets-at-doordash-4495411227?position=2&pageNum=0&refId=zddSWjX5mb2%2FYNUMTeu91w%3D%3D&trackingId=RxbexDNLPyIDOIsKlhGoeg%3D%3D",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/manager-consumer-integrated-marketing-strategic-bets-at-doordash-4495411227?position=1&pageNum=0&refId=crh8%2F9HmdTKJh4TMFQ9mJA%3D%3D&trackingId=AtObWXOyhN%2FZv%2Fc%2BgHgy7w%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "DoorDash",
@@ -416,7 +429,7 @@
   {
    "title": "LN Media & Sponsorship || Regional Brand Manager",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/ln-media-sponsorship-regional-brand-manager-at-live-nation-entertainment-4496702697?position=9&pageNum=0&refId=9TX4MHh5Q6nII84ZY27J0Q%3D%3D&trackingId=3%2BTDfzMp%2FHnHaRWrR8k98A%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/ln-media-sponsorship-regional-brand-manager-at-live-nation-entertainment-4496702697?position=5&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=K9VMmqvEY8%2FOb9WqQ66PDA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Live Nation Entertainment",
@@ -429,7 +442,7 @@
   {
    "title": "Senior Manager, Product Partnerships",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/senior-manager-product-partnerships-at-salesforce-4490984824?position=5&pageNum=0&refId=qk9C9%2Bn1uFnRvd4IlgC1GQ%3D%3D&trackingId=U4G%2FOhFqb%2FFrGUQPt8AZtg%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/senior-manager-product-partnerships-at-salesforce-4490984824?position=5&pageNum=0&refId=m5Ay70rk5CebaeYHDEg%2Fgg%3D%3D&trackingId=KcKs%2F00xnVWKwLAyYSR7cA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Salesforce",
@@ -440,9 +453,35 @@
    "is_24h": false
   },
   {
+   "title": "Director of Community Service & Partnerships",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/director-of-community-service-partnerships-at-university-of-massachusetts-dartmouth-4489839219?position=5&pageNum=0&refId=9E1rCEgMRerKZi4peYmdYw%3D%3D&trackingId=IxZYphpSgof6KtOqM8WYPw%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "University of Massachusetts Dartmouth",
+   "lid": "4489839219",
+   "id": "linkedin-4489839219",
+   "first_seen": "2026-11-14T13:05:16.802767+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "LN Media & Sponsorship || Regional Brand Manager",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/ln-media-sponsorship-regional-brand-manager-at-live-nation-entertainment-4490028464?position=7&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=YbORWikZEaHDYpTchnxyaA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Live Nation Entertainment",
+   "lid": "4490028464",
+   "id": "linkedin-4490028464",
+   "first_seen": "2026-11-12T21:05:20.640708+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Director, AI Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-ai-partnerships-at-salesforce-4488181406?position=3&pageNum=0&refId=GvS0k3jm7PAypn45ain0%2Bw%3D%3D&trackingId=tOo3njaLtN0WE0zxnMWzBA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-ai-partnerships-at-salesforce-4488181406?position=3&pageNum=0&refId=bdkVQerHqHIjrr3cwdH9PA%3D%3D&trackingId=KKeDrf%2FsOnSwROwddAP25Q%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Salesforce",
@@ -455,7 +494,7 @@
   {
    "title": "Director, AI Partnerships",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-ai-partnerships-at-salesforce-4488185351?position=2&pageNum=0&refId=GvS0k3jm7PAypn45ain0%2Bw%3D%3D&trackingId=AMBa2nPGIzbYESoKUaB0lQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-ai-partnerships-at-salesforce-4488185351?position=2&pageNum=0&refId=bdkVQerHqHIjrr3cwdH9PA%3D%3D&trackingId=wTZH%2FqMIPFcGqhhbaSKJ8A%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Salesforce",
@@ -468,7 +507,7 @@
   {
    "title": "VP, Community & Sustainability",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/vp-community-sustainability-at-riot-platforms-inc-4487969725?position=5&pageNum=0&refId=hueZwGLtS4JszSg4BHS5WQ%3D%3D&trackingId=He%2Bpk5%2FkK1bqqTvcn%2BIk2A%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/vp-community-sustainability-at-riot-platforms-inc-4487969725?position=4&pageNum=0&refId=H18MLQRPK7n7zsBbUiTXsQ%3D%3D&trackingId=hkZ7B6%2Fn6JX3NmXLlEjyYw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Riot Platforms, Inc.",
@@ -481,7 +520,7 @@
   {
    "title": "Director, Community Leadership",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-community-leadership-at-national-audubon-society-4488442022?position=3&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=LZhkljGNvxIbFbdJL1NnUQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-community-leadership-at-national-audubon-society-4488442022?position=2&pageNum=0&refId=9E1rCEgMRerKZi4peYmdYw%3D%3D&trackingId=G5xhG73Wb8zYesCX52Zf%2Bw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "National Audubon Society",
@@ -494,7 +533,7 @@
   {
    "title": "Head of Partnerships, GCP",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-gcp-at-mathco-4483675621?position=7&pageNum=0&refId=ZRADXqS0ZG%2FYQWz1eLIy5A%3D%3D&trackingId=Zu%2FCSnWNcCy9vatst2njew%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-gcp-at-mathco-4483675621?position=8&pageNum=0&refId=ezOm5QcEbkrozOj3K9tHXw%3D%3D&trackingId=hXgJ506lJj7dsDtlvmJtcQ%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "MathCo",
@@ -507,7 +546,7 @@
   {
    "title": "Partnerships Manager - Databricks",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/partnerships-manager-databricks-at-mathco-4483206567?position=6&pageNum=0&refId=qk9C9%2Bn1uFnRvd4IlgC1GQ%3D%3D&trackingId=HYvrxzkoCtJop%2FtZLTDa6w%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/partnerships-manager-databricks-at-mathco-4483206567?position=6&pageNum=0&refId=m5Ay70rk5CebaeYHDEg%2Fgg%3D%3D&trackingId=94eAgT5lekIyJBpLdV1Udw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "MathCo",
@@ -518,9 +557,74 @@
    "is_24h": false
   },
   {
+   "title": "Manager - Brand Partnerships",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/manager-brand-partnerships-at-nyu-langone-health-4481619424?position=9&pageNum=0&refId=QcUnCSUZX6YDMhkdt1E%2Fbg%3D%3D&trackingId=7KNV21Ju%2BUsDPV6uekohXw%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "NYU Langone Health",
+   "lid": "4481619424",
+   "id": "linkedin-4481619424",
+   "first_seen": "2026-10-23T20:05:20.332252+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Strategic Partnerships Manager (m/f/d) - US",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/strategic-partnerships-manager-m-f-d-us-at-voize-4462431923?position=4&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=lwJb6e%2F9nWnJpf19ed2FMA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "voize",
+   "lid": "4462431923",
+   "id": "linkedin-4462431923",
+   "first_seen": "2026-10-22T20:05:20.307454+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Manager of Engagement and Partnerships",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/manager-of-engagement-and-partnerships-at-nyu-langone-health-4470725230?position=6&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=L4NyAftDXASdJRJRPiufeA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "NYU Langone Health",
+   "lid": "4470725230",
+   "id": "linkedin-4470725230",
+   "first_seen": "2026-10-21T20:05:19.413404+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Partnerships Manager",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/partnerships-manager-at-datasnipper-4482124205?position=3&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=EBQvTZ6FlDWeJPaDir9tDQ%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "DataSnipper",
+   "lid": "4482124205",
+   "id": "linkedin-4482124205",
+   "first_seen": "2026-10-21T20:05:19.413382+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Community Empowerment Manager",
+   "location": "Chicago, IL",
+   "url": "https://www.linkedin.com/jobs/view/community-empowerment-manager-at-mortenson-4481784552?position=4&pageNum=0&refId=hcgYkkOOvbb%2BbrbUWl2UNw%3D%3D&trackingId=tUCv9XakIRvQOPol8QOOtA%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Mortenson",
+   "lid": "4481784552",
+   "id": "linkedin-4481784552",
+   "first_seen": "2026-10-21T12:05:18.428916+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
    "title": "Head of Partnerships - Baseball and Softball",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-baseball-and-softball-at-double-good-4480414251?position=6&pageNum=0&refId=ZRADXqS0ZG%2FYQWz1eLIy5A%3D%3D&trackingId=79hayd%2BCCFGrKeXrB%2Fnt5g%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/head-of-partnerships-baseball-and-softball-at-double-good-4480414251?position=7&pageNum=0&refId=ezOm5QcEbkrozOj3K9tHXw%3D%3D&trackingId=V2Yih65RbUTiMcL7sfRb6g%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Double Good",
@@ -533,7 +637,7 @@
   {
    "title": "Director of Channel Partnerships - Leading FinTech Startup",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-channel-partnerships-leading-fintech-startup-at-three-pillars-recruiting-4472392308?position=5&pageNum=0&refId=GvS0k3jm7PAypn45ain0%2Bw%3D%3D&trackingId=V1S9xWyefN14mAIjpJ11rA%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-channel-partnerships-leading-fintech-startup-at-three-pillars-recruiting-4472392308?position=5&pageNum=0&refId=bdkVQerHqHIjrr3cwdH9PA%3D%3D&trackingId=rIEfzWTVlThiZ0MnDmokTw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Three Pillars Recruiting",
@@ -546,7 +650,7 @@
   {
    "title": "Director of Community Engagement",
    "location": "Remote (US)",
-   "url": "https://www.linkedin.com/jobs/view/director-of-community-engagement-at-goodwill-southern-los-angeles-county-4472096315?position=9&pageNum=0&refId=K%2BSqGdNkOHSlY9LVDRfD9w%3D%3D&trackingId=nWwnAKS%2FfWcwpa5lSfOaeQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/director-of-community-engagement-at-goodwill-southern-los-angeles-county-4472096315?position=7&pageNum=0&refId=9E1rCEgMRerKZi4peYmdYw%3D%3D&trackingId=iNBX0aiQQENNFlMQUgCiTw%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Goodwill Southern Los Angeles County",
@@ -558,27 +662,40 @@
   },
   {
    "title": "Business Development and Channel Partnerships Manager",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/business-development-and-channel-partnerships-manager-at-early-warning-4470973509?position=2&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=aXXZILGR1FNjx3R%2F%2B2azCQ%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Early Warning",
+   "lid": "4470973509",
+   "id": "linkedin-4470973509",
+   "first_seen": "2026-09-26T12:05:17.653549+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Business Development and Channel Partnerships Manager",
+   "location": "Remote (US)",
+   "url": "https://www.linkedin.com/jobs/view/business-development-and-channel-partnerships-manager-at-early-warning-4470969695?position=1&pageNum=0&refId=JPmqmCPDa0j2%2BY3Ngup25Q%3D%3D&trackingId=t1quzyNFW5CfW%2BJB8upTbw%3D%3D",
+   "published": "",
+   "source": "linkedin",
+   "company": "Early Warning",
+   "lid": "4470969695",
+   "id": "linkedin-4470969695",
+   "first_seen": "2026-09-26T12:05:17.653394+00:00",
+   "new": false,
+   "is_24h": false
+  },
+  {
+   "title": "Business Development and Channel Partnerships Manager",
    "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/business-development-and-channel-partnerships-manager-at-early-warning-4470973512?position=1&pageNum=0&refId=qk9C9%2Bn1uFnRvd4IlgC1GQ%3D%3D&trackingId=9ur6W9yG58dew8pAvOpeKQ%3D%3D",
+   "url": "https://www.linkedin.com/jobs/view/business-development-and-channel-partnerships-manager-at-early-warning-4470973512?position=1&pageNum=0&refId=m5Ay70rk5CebaeYHDEg%2Fgg%3D%3D&trackingId=0auA3K6VpseB4gl3rYqHBA%3D%3D",
    "published": "",
    "source": "linkedin",
    "company": "Early Warning",
    "lid": "4470973512",
    "id": "linkedin-4470973512",
    "first_seen": "2026-09-26T12:05:17.652188+00:00",
-   "new": false,
-   "is_24h": false
-  },
-  {
-   "title": "Senior Sales Manager, Exhibits and Sponsorships",
-   "location": "Chicago, IL",
-   "url": "https://www.linkedin.com/jobs/view/senior-sales-manager-exhibits-and-sponsorships-at-association-management-center-4470155629?position=3&pageNum=0&refId=fwZANPSoi4AtniJfzlRRDg%3D%3D&trackingId=%2BqrLgBQYUgbHqCuADzQtBQ%3D%3D",
-   "published": "",
-   "source": "linkedin",
-   "company": "Association Management Center",
-   "lid": "4470155629",
-   "id": "linkedin-4470155629",
-   "first_seen": "2026-09-25T20:05:17.527733+00:00",
    "new": false,
    "is_24h": false
   }
